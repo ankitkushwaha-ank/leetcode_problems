@@ -4,6 +4,7 @@ Welcome to my daily LeetCode solutions repository! This repo serves as a persona
 
 ![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Synced with](https://img.shields.io/badge/Synced%20with-LeetSync-orange?style=flat)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Ankitkushwaha--ank-FFA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/u/Ankitkushwaha-ank/)
 
 ## Repository Structure
 
@@ -25,4 +26,4 @@ Each problem has its own dedicated folder named after the LeetCode problem numbe
 4. Auto-sync the accepted submission here via LeetSync.
 
 ---
-*Maintained by [ankitkushwaha-ank](https://github.com/ankitkushwaha-ank)*
+*Maintained by [ankitkushwaha-ank](https://github.com/ankitkushwaha-ank) | [LeetCode Profile](https://leetcode.com/u/Ankitkushwaha-ank/)*
